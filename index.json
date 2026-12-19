@@ -1,0 +1,156 @@
+{
+ "generated_at": "2026-12-19T15:06:11Z",
+ "retention_days": 30,
+ "files": [
+  {
+   "name": "news/2026-12-19.json",
+   "sha256": "2d5935dc5f8d4053f45719969cb23fa28ec895923c5a960940fe4b72a0a40d59",
+   "count": 1430
+  },
+  {
+   "name": "news/2026-12-18.json",
+   "sha256": "9a9e851e4b730f066f4989822e7cfed612461347eb41bc3dbe56bb6f6f04ffaa",
+   "count": 2702
+  },
+  {
+   "name": "news/2026-12-17.json",
+   "sha256": "a1fba7c1cdee6d83b0b29bf8c95b4f127206253170fe572136d5ead2ac6b0eb3",
+   "count": 2787
+  },
+  {
+   "name": "news/2026-12-16.json",
+   "sha256": "11c8b8bbd08192e433bb8354062f50a12b44ad4c9ce9f8e152d777d4fcc1a776",
+   "count": 2619
+  },
+  {
+   "name": "news/2026-12-15.json",
+   "sha256": "99253c227702b4d650d4ae4cd3d37b24c7ed5b5a95d969ba017158227503ba90",
+   "count": 2802
+  },
+  {
+   "name": "news/2026-12-14.json",
+   "sha256": "bcbcc9f4dba3c6dad876e1d314b228832c6e1890ee46167e453add83ac3a3219",
+   "count": 2651
+  },
+  {
+   "name": "news/2026-12-13.json",
+   "sha256": "529be2c502ab1cc43763fc649c9e43c914065561869272dea9560fe2f3bb7a23",
+   "count": 1670
+  },
+  {
+   "name": "news/2026-12-12.json",
+   "sha256": "6fdfab21837056a4e6be7bca2d7f0ae6c12bb3e936fd87c038a19511d457fc67",
+   "count": 1792
+  },
+  {
+   "name": "news/2026-12-11.json",
+   "sha256": "6179f78a47454c5b18d9f56ee2510fa7a6069fa99c11b615902bf074b92e451e",
+   "count": 2896
+  },
+  {
+   "name": "news/2026-12-10.json",
+   "sha256": "d95f7143915ccbc64324380545859086e1e3643132ca7d9e760cac9187fb79d2",
+   "count": 2960
+  },
+  {
+   "name": "news/2026-12-09.json",
+   "sha256": "d1f3210ab99d7346ae16ba2c843c5a5894574cdfc6f53f4215e31f2e68862766",
+   "count": 3084
+  },
+  {
+   "name": "news/2026-12-08.json",
+   "sha256": "b069204b7461efc8b1a4a8a0ddfe166d27990dbb889fb6e340424d718652372c",
+   "count": 2935
+  },
+  {
+   "name": "news/2026-12-07.json",
+   "sha256": "6e53d4c08ca3861355edfdb6ace6f9a67352a83de562571e56af7c34f0eae0e5",
+   "count": 2662
+  },
+  {
+   "name": "news/2026-12-06.json",
+   "sha256": "8560abf4684f09b1686cd6209a837e8f937724e2959e2db4e7b05f4e0795f982",
+   "count": 1728
+  },
+  {
+   "name": "news/2026-12-05.json",
+   "sha256": "b96f7c20d8c0e944dde398b600d4f1f46908a3a3d749e580715cdf1ec9fe348e",
+   "count": 1811
+  },
+  {
+   "name": "news/2026-12-04.json",
+   "sha256": "338786af9a00d57a7c8a3d196319452062bd161666e1f1cb475d450b28af3d3f",
+   "count": 2856
+  },
+  {
+   "name": "news/2026-12-03.json",
+   "sha256": "e323471032cded368cb72a157942102fb6bc82917a57c010d6c09fd4e18eeb04",
+   "count": 2944
+  },
+  {
+   "name": "news/2026-12-02.json",
+   "sha256": "d5ce88565594bc3b660b4ccb8652b9b34e7cb30da3b68ee37d3fa8467e12c39e",
+   "count": 3185
+  },
+  {
+   "name": "news/2026-12-01.json",
+   "sha256": "7c4eecbec7bf2c302f96d86b654c91a3483f1f404ad91d135c3f061ff2fe9eb8",
+   "count": 3194
+  },
+  {
+   "name": "news/2026-11-30.json",
+   "sha256": "5a9facf7c6207f263c432e9ffa89e81c46bafd519e2b4cd513aac808ede4f653",
+   "count": 2768
+  },
+  {
+   "name": "news/2026-11-29.json",
+   "sha256": "87fa73635d203a1ca4c12d880dfcedd569bf95c19238206f4d5a8e5054c6ae48",
+   "count": 1854
+  },
+  {
+   "name": "news/2026-11-28.json",
+   "sha256": "753f97cb70c2c42f6ff17bf0a369f8adfdc86e8523c6de0e484af1d61e6b2cfc",
+   "count": 1722
+  },
+  {
+   "name": "news/2026-11-27.json",
+   "sha256": "6058350dae1be48ece4f687f99a9c950fd4d81674c4cccd6e1ebce10b40e5cb3",
+   "count": 2471
+  },
+  {
+   "name": "news/2026-11-26.json",
+   "sha256": "751b90d5cfd1161dc6ec43a92df3235b8aa874fa5435b013dea1f66cf896ca7e",
+   "count": 1938
+  },
+  {
+   "name": "news/2026-11-25.json",
+   "sha256": "24a8944615daf4c941d7bfe31abbedfbf724045c16e734df04ace9918613de1c",
+   "count": 3009
+  },
+  {
+   "name": "news/2026-11-24.json",
+   "sha256": "553f4b61f58147704295e4615415b5e6abfc9ed5cc573255bf5b522c1d569fa6",
+   "count": 2889
+  },
+  {
+   "name": "news/2026-11-23.json",
+   "sha256": "a1189b9b329ff7d96fcca52f8a06af22bb5ebe60eba7026e5b111fd5dc37b000",
+   "count": 2618
+  },
+  {
+   "name": "news/2026-11-22.json",
+   "sha256": "896c9e3c6da41d59d70f49342f87f45db8a84fb9ec1968052b15946c45fc8920",
+   "count": 1750
+  },
+  {
+   "name": "news/2026-11-21.json",
+   "sha256": "fcd2ecdce598058f76ccfe4be395ece7d7461872fb2fb9117e04fa5e0a562884",
+   "count": 1735
+  },
+  {
+   "name": "news/2026-11-20.json",
+   "sha256": "26692138de752722bb4d749576ad2f2fac984268b623038c1de858919cc96029",
+   "count": 2892
+  }
+ ]
+}
